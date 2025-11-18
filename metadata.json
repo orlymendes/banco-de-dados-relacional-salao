@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Gerador de Banco de Dados Relacional",
+  "description": "Um aplicativo que usa IA para gerar um esquema de banco de dados relacional completo, incluindo instruções CREATE TABLE e INSERT com dados fictícios, com base na descrição de um usuário. Ele também fornece uma representação visual do esquema.",
+  "requestFramePermissions": []
+}
